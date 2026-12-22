@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0b">
+<title>DREEH BARBER | Barbearia & Estilo</title>
+<meta name="description" content="Agende seu horário na Dreeh Barber, no Bugio, Aracaju.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0b;--panel:#141414;--gold:#c9a66b;--gold2:#e5cc9b;--muted:#aaa49a;--line:#30291f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f6f2eb;font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b0b0beF;backdrop-filter:blur(12px);border-bottom:1px solid #29231a}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center}.mark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font:800 25px 'Playfair Display';transform:rotate(45deg)}.mark span{transform:rotate(-45deg)}.brand strong{display:block;letter-spacing:3px;font-size:14px}.brand small{color:var(--gold);font-size:9px;letter-spacing:2px}.navlinks{display:flex;gap:26px;color:#d5cec2;font-size:13px}.navlinks a:hover{color:var(--gold2)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--gold);color:#111;padding:14px 20px;border:0;border-radius:2px;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold2)}
+.hero{min-height:610px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:48px;padding:65px 0}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:700}.hero h1{font:800 clamp(44px,6vw,76px)/1.02 'Playfair Display';margin:18px 0}.hero h1 em{color:var(--gold2);font-style:normal}.hero p{color:#bdb6aa;line-height:1.8;max-width:480px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-photo{height:500px;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 38%;filter:brightness(.85)}.hero-photo:after{content:"";position:absolute;inset:12px -12px -12px 12px;border:1px solid #a88752;z-index:-1}.hero-tag{position:absolute;bottom:22px;left:-18px;background:#111;padding:16px 20px;border-left:3px solid var(--gold)}.hero-tag b{display:block;color:var(--gold2);letter-spacing:2px;font-size:12px}.hero-tag small{color:#aaa}
+section{padding:78px 0}.section-head{text-align:center;margin:0 auto 38px;max-width:650px}.section-head h2{font:700 clamp(32px,4vw,46px) 'Playfair Display';margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallery figure{margin:0;overflow:hidden;background:#161616;position:relative}.gallery img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}.gallery figure:hover img{transform:scale(1.045)}.gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:28px 14px 13px;background:linear-gradient(transparent,#000c);font-size:12px;letter-spacing:1px}
+.services{background:#111}.service-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 42px}.service{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-bottom:1px solid #302a22}.service span{color:#eee}.service b{color:var(--gold2);white-space:nowrap}.booking{display:grid;grid-template-columns:.75fr 1.25fr;gap:42px;align-items:start}.booking-copy h2{font:700 42px 'Playfair Display';margin:12px 0}.booking-copy p{color:var(--muted);line-height:1.8}.hours{border-left:2px solid var(--gold);padding:5px 0 5px 18px;margin-top:28px;color:#c9c2b7;line-height:1.9;font-size:13px}.formbox{background:var(--panel);border:1px solid #30291f;padding:28px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:var(--gold2);letter-spacing:1px;text-transform:uppercase}.field input,.field select{width:100%;background:#0c0c0c;border:1px solid #39332b;color:#f5f0e7;padding:14px;font:14px 'DM Sans';border-radius:2px}.field input:focus,.field select:focus{outline:1px solid var(--gold)}.summary{margin:20px 0;padding:16px;background:#201b14;display:flex;justify-content:space-between;align-items:center}.summary small{display:block;color:#aaa}.summary strong{font:700 25px 'Playfair Display';color:var(--gold2)}.formbox .btn{width:100%}.hint{color:#938b7f;font-size:11px;line-height:1.6;margin-top:12px}.contact{background:#111}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact-card{border:1px solid #30291f;padding:24px;background:#151515}.contact-card b{display:block;color:var(--gold2);margin:10px 0}.contact-card p{font-size:13px;color:#aaa;line-height:1.7;margin:0}
+footer{border-top:1px solid #2c261e;padding:28px 0;color:#8f887d;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:35px;padding:50px 0}.hero-photo{height:430px;width:90%;margin:0 auto}.gallery{grid-template-columns:repeat(2,1fr)}.booking{grid-template-columns:1fr}.service-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.hero h1{font-size:54px}}
+@media(max-width:440px){.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-photo{height:360px}.formbox{padding:18px}.hero-actions .btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><div class="mark"><span>D</span></div><div><strong>DREEH BARBER</strong><small>BARBEARIA • ESTILO • PERSONALIDADE</small></div></a>
+<nav class="navlinks"><a href="#trabalhos">Trabalhos</a><a href="#servicos">Serviços</a><a href="#agendar">Agendar</a><a href="#contato">Localização</a><a href="/admin.html">Área do barbeiro</a></nav>
+<a class="btn" href="#agendar">AGENDAR HORÁRIO ↗</a>
+</div></header>
+<main>
+<div class="wrap hero">
+<div><div class="eyebrow">PRECISÃO EM CADA DETALHE</div><h1>Seu estilo.<br><em>Sua identidade.</em></h1><p>Mais que um corte: uma experiência de cuidado, atitude e personalidade. Encontre seu estilo na Dreeh Barber.</p><div class="hero-actions"><a class="btn" href="#agendar">RESERVE SEU HORÁRIO ↗</a><a class="btn outline" href="#trabalhos">VER TRABALHOS</a></div></div>
+<div class="hero-photo"><img src="assets/degrade-close.jpg" alt="Close do degradê com desenho artístico realizado na Dreeh Barber"><div class="hero-tag"><b>DREEH BARBER</b><small>O detalhe faz a diferença.</small></div></div>
+</div>
+<section id="trabalhos"><div class="wrap"><div class="section-head"><div class="eyebrow">NOSSO PORTFÓLIO</div><h2>A arte está nos detalhes.</h2><p>Alguns estilos registrados na barbearia. Escolha sua inspiração e venha renovar o visual.</p></div>
+<div class="gallery">
+<figure><img src="assets/degrade-close.jpg" alt="Close do degradê com desenho artístico"><figcaption>DEGRADÊ COM DESENHO</figcaption></figure>
+<figure><img src="assets/corte-2.jpg" alt="Corte social com acabamento"><figcaption>CORTE SOCIAL</figcaption></figure>
+<figure><img src="assets/corte-3.jpg" alt="Corte com desenho artístico"><figcaption>RISCO ARTÍSTICO</figcaption></figure>
+<figure><img src="assets/corte-4.jpg" alt="Cabelo cacheado com degradê"><figcaption>CACHEADO + DEGRADÊ</figcaption></figure>
+<figure><img src="assets/corte-5.jpg" alt="Trabalho de tranças"><figcaption>TRANÇAS</figcaption></figure>
+<figure><img src="assets/corte-6.jpg" alt="Tranças detalhadas"><figcaption>DETALHES</figcaption></figure>
+<figure><img src="assets/corte-7.jpg" alt="Close do corte com linha marcada"><figcaption>LINHA MARCADA</figcaption></figure>
+<figure><img src="assets/corte-8.jpg" alt="Acabamento de corte"><figcaption>ACABAMENTO</figcaption></figure>
+</div></div></section>
+<section class="services" id="servicos"><div class="wrap"><div class="section-head"><div class="eyebrow">MENU DE SERVIÇOS</div><h2>Seu próximo visual começa aqui.</h2><p>Serviços e combos para manter o estilo em dia.</p></div><div class="service-grid" id="serviceList"></div></div></section>
+<section id="agendar"><div class="wrap booking"><div class="booking-copy"><div class="eyebrow">SEU HORÁRIO, DO SEU JEITO</div><h2>Agende sua experiência.</h2><p>Escolha o serviço, selecione o melhor dia e horário e envie sua solicitação diretamente para a equipe pelo WhatsApp.</p><div class="hours"><b>HORÁRIOS DE ATENDIMENTO</b><br>Segunda a sábado · 08h às 19h<br>Domingo · 08h às 12h</div></div>
+<form class="formbox" id="bookingForm"><div class="formgrid">
+<div class="field full"><label for="service">Serviço desejado</label><select id="service" required></select></div>
+<div class="field"><label for="date">Data</label><input id="date" type="date" required></div>
+<div class="field"><label for="time">Horário</label><select id="time" required disabled><option value="">Escolha a data primeiro</option></select></div>
+<div class="field"><label for="name">Seu nome</label><input id="name" type="text" placeholder="Nome completo" required></div>
+<div class="field"><label for="phone">Seu telefone</label><input id="phone" type="tel" placeholder="(79) 99999-9999" required></div>
+</div><div class="summary"><div><small>VALOR DO SERVIÇO</small><span id="summaryName">Corte degradê</span></div><strong id="summaryPrice">R$ 30,00</strong></div>
+<button class="btn" type="submit">CONFIRMAR AGENDAMENTO ↗</button><p class="hint">Ao confirmar, o horário será reservado no sistema e ficará indisponível para outros clientes. Você receberá a confirmação na tela. Nenhuma mensagem será enviada automaticamente.</p><div id="feedback" class="hint" role="status" aria-live="polite"></div></form>
+</div></section>
+<section class="contact" id="contato"><div class="wrap"><div class="section-head"><div class="eyebrow">FAÇA UMA VISITA</div><h2>Estamos esperando por você.</h2><p>Encontre a Dreeh Barber no Bugio, em Aracaju.</p></div><div class="contact-grid">
+<div class="contact-card">⌖<b>ENDEREÇO</b><p>Avenida Poço do Mero, nº 404<br>Bugio, Aracaju – SE</p></div>
+<div class="contact-card">◷<b>FUNCIONAMENTO</b><p>Segunda a sábado: 08h–19h<br>Domingo: 08h–12h</p></div>
+<div class="contact-card">✆<b>FALE CONOSCO</b><p>(79) 98862-8676<br><a style="color:var(--gold2)" href="https://www.instagram.com/dreeh.barber/" target="_blank" rel="noopener">@dreeh.barber no Instagram</a></p></div>
+</div><p style="text-align:center;margin-top:26px"><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Avenida+Po%C3%A7o+do+Mero+404+Bugio+Aracaju+SE">ABRIR LOCALIZAÇÃO NO MAPA ↗</a></p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> DREEH BARBER · Todos os direitos reservados.</span><span>ESTILO NÃO SE EXPLICA. SE VIVE.</span></div></footer>
+<script>
+const services=[
+["Corte degradê",30],["Corte social",28],["Barba",22],["Sobrancelha",10],["Pezinho",10],
+["Corte / barba",45],["Corte c/Sobrancelha",38],["Corte/Sobrancelha/barba",50],
+["Corte/ pigmentação",45],["Corte td na tesoura",35],["Luzes+corte",100],
+["Platinado",120],["Sobrancelha de henna",35]
+];
+const service=document.getElementById('service'), list=document.getElementById('serviceList');
+services.forEach(([n,p])=>{let o=document.createElement('option');o.value=n;o.textContent=`${n} — R$ ${p.toFixed(2).replace('.',',')}`;service.append(o);
+let row=document.createElement('div');row.className='service';row.innerHTML=`<span>${n}</span><b>R$ ${p.toFixed(2).replace('.',',')}</b>`;list.append(row)});
+function updatePrice(){let item=services.find(x=>x[0]===service.value);document.getElementById('summaryName').textContent=item[0];document.getElementById('summaryPrice').textContent='R$ '+item[1].toFixed(2).replace('.',',')}
+service.addEventListener('change',updatePrice);updatePrice();
+const date=document.getElementById('date'), time=document.getElementById('time');
+const today=new Date();const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);date.min=localToday;
+// Agendamentos com início a cada 30 minutos. Cada atendimento ocupa 1 hora.
+function makeSlots(start,end){const out=[];let [h,m]=start.split(':').map(Number),[eh,em]=end.split(':').map(Number);for(let t=h*60+m;t<=eh*60+em-60;t+=30)out.push(String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0'));return out;}
+const slotsWeek=[...makeSlots('08:00','12:00'),...makeSlots('13:30','19:00')];
+const slotsSunday=makeSlots('08:00','12:00');
+async function loadSlots(){time.innerHTML='<option value="">Carregando horários...</option>';time.disabled=true;if(!date.value)return;
+ const day=new Date(date.value+'T12:00:00').getDay();if(day===0){time.innerHTML='<option value="">Domingo: escolha um horário</option>';}
+ else{time.innerHTML='<option value="">Selecione um horário</option>';}
+ try{const r=await fetch('/api/slots?date='+encodeURIComponent(date.value));if(!r.ok)throw new Error('API');const data=await r.json();const slots=day===0?slotsSunday:slotsWeek;
+ let available=0;slots.forEach(t=>{if(data.blocked.includes(t))return;const o=document.createElement('option');o.value=t;o.textContent=t;time.append(o);available++;});
+ if(!available)time.innerHTML='<option value="">Sem horários disponíveis</option>';time.disabled=available===0;
+ }catch(e){time.innerHTML='<option value="">Agendamento temporariamente indisponível</option>';document.getElementById('feedback').textContent='Não foi possível consultar os horários. Tente novamente em instantes.';}}
+date.addEventListener('change',loadSlots);
+document.getElementById('bookingForm').addEventListener('submit',async e=>{e.preventDefault();
+ const item=services.find(x=>x[0]===service.value),name=document.getElementById('name').value.trim(),phone=document.getElementById('phone').value.trim(),feedback=document.getElementById('feedback');
+ if(!item||!date.value||!time.value||!name||!phone)return;
+ const chosen=time.value;feedback.textContent='Confirmando seu horário...';
+ try{const r=await fetch('/api/bookings',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name,phone,service:item[0],price:item[1],date:date.value,time:chosen})});const data=await r.json();
+ if(r.status===409){feedback.textContent='Esse horário acabou de ser reservado por outra pessoa. Escolha outro horário.';await loadSlots();return;}
+ if(!r.ok)throw new Error(data.error||'Falha');const [y,m,d]=date.value.split('-');feedback.innerHTML='';feedback.textContent=`Agendamento solicitado com sucesso! ${d}/${m}/${y} às ${chosen}. A Dreeh Barber já pode visualizar no painel do barbeiro.`;document.getElementById('bookingForm').reset();time.innerHTML='<option value="">Escolha a data primeiro</option>';time.disabled=true;
+ }catch(err){feedback.textContent='Não foi possível confirmar agora. Tente novamente mais tarde.';}
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+name = "dreeh-barber"
+main = "worker.js"
+compatibility_date = "2026-12-20"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dreeh-barber-db"
+database_id = "de7ad070-d4e7-468e-9a07-3ccb6ad3500b"
